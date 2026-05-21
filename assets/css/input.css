@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Custom Theme Colors */
+@theme {
+  /* Premium Gold */
+  --color-premium-50: #fcfaf3;
+  --color-premium-100: #f8f1d8;
+  --color-premium-200: #f0e0a8;
+  --color-premium-300: #e5cb72;
+  --color-premium-400: #d8b84a;
+  --color-premium-500: #c9a227; /* main */
+  --color-premium-600: #b8921f;
+  --color-premium-700: #9b7819;
+  --color-premium-800: #7d6115;
+  --color-premium-900: #5f4910;
+
+  /* Ivory / Light Background */
+  --color-ivory-50: #fdfcf9;
+  --color-ivory-100: #f8f6f1;
+  --color-ivory-200: #f1eee6;
+
+  /* Luxury Dark */
+  --color-luxury-800: #1f2937;
+  --color-luxury-900: #111827;
+  --color-luxury-950: #0b1120;
+}

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en" class="transition-colors duration-300">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balloon Decor Studio</title>
+    <link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" href="/assets/images/favicon.jpg">
+<link rel="apple-touch-icon" href="/assets/images/favicon.jpg">
+  <link rel="stylesheet" href="/assets/css/output.css">
+</head>
+
+<body>
+    <nav class="sticky top-0 z-50 backdrop-blur-xl bg-white/80 dark:bg-luxury-950 border-b border-gray-200/50 dark:border-gray-800 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <a href="#" class="text-2xl font-bold tracking-wide text-premium-500">
+      Balloon
+      <span class="text-gray-900 dark:text-white">
+        Studio
+      </span>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-gray-700 dark:text-gray-200">
+
+      <li>
+        <a href="/pages/index.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/gallery.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Gallery
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/packages.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Packages
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/contact.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Contact
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- Right Side -->
+    <div class="flex items-center gap-3">
+
+      <!-- Dark Toggle -->
+      <button
+        onclick="toggleDarkMode()"
+        class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 transition"
+      >
+        🌙
+      </button>
+
+      <!-- RTL Toggle -->
+      <button
+        onclick="toggleDirection()"
+        class="px-3 h-10 rounded-full border dark:text-white border-gray-300 dark:border-gray-700 text-sm hover:border-premium-500 transition"
+      >
+        RTL
+      </button>
+
+      <!-- CTA -->
+      <a
+  href="book-now.html"
+  class="hidden md:block bg-premium-500 hover:bg-premium-600 text-white px-6 py-2.5 rounded-full transition shadow-lg"
+>
+  Book Now
+</a>
+
+   
+
+      <!-- Mobile Menu -->
+      <button
+        id="menuBtn"
+        class="md:hidden text-2xl text-gray-800 dark:text-white"
+      >
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown -->
+  <div
+    id="mobileMenu"
+    class="hidden md:hidden px-6 pb-5 bg-white dark:bg-luxury-950 text-gray-700 dark:text-white border-t border-gray-200 dark:border-gray-800"
+  >
+    <a href="#" class="block py-3 hover:text-premium-500">Home</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Gallery</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Packages</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Contact</a>
+
+<a
+  href="/pages/book-now.html"
+  class="mt-4 block w-full text-center bg-premium-500 hover:bg-premium-600 text-white py-3 rounded-full transition"
+>
+  Book Now
+</a>
+  </div>
+</nav>
+
+<main>
+  <!-- CONTACT HERO -->
+<section class="py-12 md:py-22 bg-white dark:bg-gray-950 transition-colors duration-300">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+
+    <p class="text-premium-500 uppercase tracking-[0.25em] font-semibold mb-4">
+      Let’s Connect
+    </p>
+
+    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white">
+      We’d Love to
+      <span class="text-premium-500">Hear From You</span>
+    </h1>
+
+    <p class="mt-6 text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+      Whether you have questions, need a custom quote,
+      or want help planning your event,
+      our team is here to assist.
+    </p>
+
+  </div>
+</section>
+
+<!-- PREMIUM CONTACT DETAILS -->
+<section class="py-12 md:py-22 bg-ivory-100 dark:bg-gray-900 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-14">
+      <p class="text-premium-500 uppercase tracking-[0.25em] font-semibold mb-4">
+        Reach Us Anytime
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">
+        Your Celebration Starts
+        <span class="text-premium-500">With a Conversation</span>
+      </h2>
+
+      <p class="mt-4 max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
+        Choose the most convenient way to connect with our design team.
+        We’re here to help bring your ideas beautifully to life.
+      </p>
+    </div>
+
+    <!-- Premium Cards -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- Call -->
+      <a href="tel:+91XXXXXXXXXX"
+        class="group bg-white dark:bg-gray-800 rounded-[2rem] p-8 shadow-md hover:shadow-xl transition duration-300 text-center">
+
+        <div class="w-16 h-16 mx-auto rounded-full bg-premium-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition">
+          📞
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 dark:text-white">
+          Call Us
+        </h3>
+
+        <p class="mt-3 text-gray-600 dark:text-gray-300">
+          +91 XXXXX XXXXX
+        </p>
+
+        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">
+          Direct support & quick answers
+        </p>
+      </a>
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/91XXXXXXXXXX"
+        class="group bg-white dark:bg-gray-800 rounded-[2rem] p-8 shadow-md hover:shadow-xl transition duration-300 text-center">
+
+        <div class="w-16 h-16 mx-auto rounded-full bg-premium-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition">
+          💬
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 dark:text-white">
+          WhatsApp
+        </h3>
+
+        <p class="mt-3 text-gray-600 dark:text-gray-300">
+          Instant Messaging
+        </p>
+
+        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">
+          Usually replies within 30 mins
+        </p>
+      </a>
+
+      <!-- Email -->
+      <a href="mailto:hello@balloonstudio.com"
+        class="group bg-white dark:bg-gray-800 rounded-[2rem] p-8 shadow-md hover:shadow-xl transition duration-300 text-center">
+
+        <div class="w-16 h-16 mx-auto rounded-full bg-premium-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition">
+          ✉️
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 dark:text-white">
+          Email Us
+        </h3>
+
+        <p class="mt-3 text-gray-600 dark:text-gray-300">
+          hello@balloonstudio.com
+        </p>
+
+        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">
+          For quotes & detailed inquiries
+        </p>
+      </a>
+
+      <!-- Studio -->
+      <div
+        class="group bg-white dark:bg-gray-800 rounded-[2rem] p-8 shadow-md hover:shadow-xl transition duration-300 text-center">
+
+        <div class="w-16 h-16 mx-auto rounded-full bg-premium-100 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition">
+          📍
+        </div>
+
+        <h3 class="text-xl font-bold text-gray-900 dark:text-white">
+          Visit Studio
+        </h3>
+
+        <p class="mt-3 text-gray-600 dark:text-gray-300">
+          Your City, Address
+        </p>
+
+        <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">
+          By appointment only
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT FORM + MAP (FINAL SECTION) -->
+<section class="py-24 bg-white dark:bg-gray-950 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-14">
+      <p class="text-premium-500 uppercase tracking-[0.25em] font-semibold mb-4">
+        Let’s Build Something Beautiful
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">
+        Tell Us About Your
+        <span class="text-premium-500">Dream Event</span>
+      </h2>
+
+      <p class="mt-4 max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
+        Share your ideas and we’ll turn them into a beautifully designed celebration experience.
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid lg:grid-cols-2 gap-12 items-start">
+
+      <!-- FORM -->
+      <div class="bg-ivory-100 dark:bg-gray-900 p-10 rounded-[2rem] shadow-xl">
+
+        <form class="space-y-5">
+
+          <input
+            type="text"
+            placeholder="Your Name"
+            class="w-full px-5 py-3 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 focus:border-premium-500 outline-none text-gray-900 dark:text-white"
+          />
+
+          <input
+            type="email"
+            placeholder="Email Address"
+            class="w-full px-5 py-3 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 focus:border-premium-500 outline-none text-gray-900 dark:text-white"
+          />
+
+          <input
+            type="tel"
+            placeholder="Phone Number"
+            class="w-full px-5 py-3 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 focus:border-premium-500 outline-none text-gray-900 dark:text-white"
+          />
+
+          <textarea
+            rows="5"
+            placeholder="Tell us about your event (theme, date, location...)"
+            class="w-full px-5 py-3 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 focus:border-premium-500 outline-none text-gray-900 dark:text-white"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="w-full bg-premium-500 hover:bg-premium-600 text-white py-3 rounded-full transition shadow-lg hover:shadow-premium-500/30"
+          >
+            Send Message
+          </button>
+
+        </form>
+      </div>
+
+      <!-- MAP + INFO -->
+      <div class="space-y-6">
+
+        <!-- Map -->
+        <div class="rounded-[2rem] overflow-hidden shadow-xl">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18..."
+            class="w-full h-[320px]"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <!-- Trust Card -->
+        <div class="bg-ivory-100 dark:bg-gray-900 p-8 rounded-[2rem] shadow-md">
+
+          <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+            Why People Choose Us
+          </h3>
+
+          <ul class="mt-5 space-y-3 text-gray-700 dark:text-gray-300">
+            <li>✨ Premium & luxury balloon styling</li>
+            <li>🎈 On-time setup & professional execution</li>
+            <li>💛 Custom themes for every celebration</li>
+            <li>📞 Fast response & dedicated support</li>
+          </ul>
+
+          <p class="mt-6 text-sm text-gray-500 dark:text-gray-400">
+            We respond within 30–60 minutes on average.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>  
+</main>
+
+<!-- PREMIUM FOOTER -->
+<footer class="bg-white dark:bg-luxury-950 border-t border-gray-200 dark:border-gray-800 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-20">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+      <!-- Brand -->
+      <div>
+        <h3 class="text-2xl font-bold text-premium-500 mb-4">
+          Balloon
+          <span class="text-gray-900 dark:text-white">
+            Studio
+          </span>
+        </h3>
+
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Creating elegant balloon installations and unforgettable
+          celebrations with premium styling and thoughtful details.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+<div>
+  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+    Quick Links
+  </h4>
+
+  <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+    <li><a href="/pages/index.html" class="hover:text-premium-500 transition">Home</a></li>
+    <li><a href="/pages/gallery.html" class="hover:text-premium-500 transition">Services</a></li>
+    <li><a href="/pages/packages.html" class="hover:text-premium-500 transition">Pricing</a></li>
+    <li><a href="/pages/gallery.html" class="hover:text-premium-500 transition">Gallery</a></li>
+    <li><a href="" class="hover:text-premium-500 transition">Contact</a></li>
+  </ul>
+</div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+          Our Services
+        </h4>
+
+        <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+          <li>Balloon Arches</li>
+          <li>Balloon Garlands</li>
+          <li>Centerpieces</li>
+          <li>Wedding Styling</li>
+          <li>Corporate Events</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+          Contact
+        </h4>
+
+        <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+          <li>📍 Your City, India</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉ hello@balloonstudio.com</li>
+        </ul>
+
+        <!-- Social -->
+        <div class="flex gap-4 mt-6">
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            f
+          </a>
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            ig
+          </a>
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            in
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-16 pt-6 border-t border-gray-200 dark:border-gray-800 text-center text-gray-500 text-sm">
+      © 2026 Balloon Studio. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

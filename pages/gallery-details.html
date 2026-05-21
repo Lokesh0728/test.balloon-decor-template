@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="transition-colors duration-300">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery Details</title>
+    <link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" href="/assets/images/favicon.jpg">
+<link rel="apple-touch-icon" href="/assets/images/favicon.jpg">
+  <link rel="stylesheet" href="/assets/css/output.css">
+</head>
+
+<body class="bg-ivory-100 dark:bg-luxury-950">
+
+<!-- PREMIUM NAVBAR -->
+<nav class="sticky top-0 z-50 backdrop-blur-xl bg-white/80 dark:bg-luxury-950/80 border-b border-gray-200/50 dark:border-gray-800 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <a href="#" class="text-2xl font-bold tracking-wide text-premium-500">
+      Balloon
+      <span class="text-gray-900 dark:text-white">
+        Studio
+      </span>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-gray-700 dark:text-gray-200">
+
+      <li>
+        <a href="/pages/index.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/gallery.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Gallery
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/packages.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Packages
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/contact.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Contact
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- Right Side -->
+    <div class="flex items-center gap-3">
+
+      <!-- Dark Toggle -->
+      <button
+        onclick="toggleDarkMode()"
+        class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 transition"
+      >
+        🌙
+      </button>
+
+      <!-- RTL Toggle -->
+      <button
+        onclick="toggleDirection()"
+        class="px-3 h-10 rounded-full border dark:text-white border-gray-300 dark:border-gray-700 text-sm hover:border-premium-500 transition"
+      >
+        RTL
+      </button>
+
+      <!-- CTA -->
+      <a
+  href="book-now.html"
+  class="hidden md:block bg-premium-500 hover:bg-premium-600 text-white px-6 py-2.5 rounded-full transition shadow-lg"
+>
+  Book Now
+</a>
+
+
+
+      <!-- Mobile Menu -->
+      <button
+        id="menuBtn"
+        class="md:hidden text-2xl text-gray-800 dark:text-white"
+      >
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown -->
+  <div
+    id="mobileMenu"
+    class="hidden md:hidden px-6 pb-5 bg-white dark:bg-luxury-950 text-gray-700 dark:text-white border-t border-gray-200 dark:border-gray-800"
+  >
+    <a href="#" class="block py-3 hover:text-premium-500">Home</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Gallery</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Packages</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Contact</a>
+
+    <a
+  href="/pages/book-now.html"
+  class="mt-4 block w-full text-center bg-premium-500 hover:bg-premium-600 text-white py-3 rounded-full transition"
+>
+  Book Now
+</a>
+  </div>
+</nav>
+<main>
+  <section class="py-24">
+    <div id="galleryDetails" class="max-w-7xl mx-auto px-6">
+     
+    </div>
+  </section>
+</main>
+
+<!-- PREMIUM FOOTER -->
+<footer class="bg-white dark:bg-luxury-950 border-t border-gray-200 dark:border-gray-800 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-20">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+      <!-- Brand -->
+      <div>
+        <h3 class="text-2xl font-bold text-premium-500 mb-4">
+          Balloon
+          <span class="text-gray-900 dark:text-white">
+            Studio
+          </span>
+        </h3>
+
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Creating elegant balloon installations and unforgettable
+          celebrations with premium styling and thoughtful details.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+<div>
+  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+    Quick Links
+  </h4>
+
+  <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+    <li><a href="/pages/index.html" class="hover:text-premium-500 transition">Home</a></li>
+    <li><a href="/pages/gallery.html" class="hover:text-premium-500 transition">Services</a></li>
+    <li><a href="/pages/packages.html" class="hover:text-premium-500 transition">Pricing</a></li>
+    <li><a href="/pages/gallery.html" class="hover:text-premium-500 transition">Gallery</a></li>
+    <li><a href="" class="hover:text-premium-500 transition">Contact</a></li>
+  </ul>
+</div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+          Our Services
+        </h4>
+
+        <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+          <li>Balloon Arches</li>
+          <li>Balloon Garlands</li>
+          <li>Centerpieces</li>
+          <li>Wedding Styling</li>
+          <li>Corporate Events</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+          Contact
+        </h4>
+
+        <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+          <li>📍 Your City, India</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉ hello@balloonstudio.com</li>
+        </ul>
+
+        <!-- Social -->
+        <div class="flex gap-4 mt-6">
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            f
+          </a>
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            ig
+          </a>
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            in
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-16 pt-6 border-t border-gray-200 dark:border-gray-800 text-center text-gray-500 text-sm">
+      © 2026 Balloon Studio. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+  <script src="/assets/js/gallery-details.js"></script>
+  <script src="/assets/js/main.js"></script>
+  
+</body>
+</html>

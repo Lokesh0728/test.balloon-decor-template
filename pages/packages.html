@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" class="transition-colors duration-300">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balloon Decor Studio</title>
+    <link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" href="/assets/images/favicon.jpg">
+<link rel="apple-touch-icon" href="/assets/images/favicon.jpg">
+  <link rel="stylesheet" href="/assets/css/output.css">
+</head>
+<body>
+    
+<!-- PREMIUM NAVBAR -->
+<nav class="sticky top-0 z-50 backdrop-blur-xl bg-white/80 dark:bg-luxury-950 border-b border-gray-200/50 dark:border-gray-800 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <a href="/pages/index.html" class="text-2xl font-bold tracking-wide text-premium-500">
+      Balloon
+      <span class="text-gray-900 dark:text-white">
+        Studio
+      </span>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-gray-700 dark:text-gray-200">
+
+      <li>
+        <a href="/pages/index.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/gallery.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Gallery
+        </a>
+      </li>
+
+      <li>
+        <a href="#"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Packages
+        </a>
+      </li>
+
+      <li>
+        <a href="/pages/contact.html"
+          class="relative py-2 transition hover:text-premium-500
+          after:absolute after:left-0 after:bottom-0
+          after:h-[2px] after:w-0
+          after:bg-premium-500
+          after:transition-all after:duration-300
+          hover:after:w-full">
+          Contact
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- Right Side -->
+    <div class="flex items-center gap-3">
+
+      <!-- Dark Toggle -->
+      <button
+        onclick="toggleDarkMode()"
+        class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 transition"
+      >
+        🌙
+      </button>
+
+      <!-- RTL Toggle -->
+      <button
+        onclick="toggleDirection()"
+        class="px-3 h-10 rounded-full border dark:text-white border-gray-300 dark:border-gray-700 text-sm hover:border-premium-500 transition"
+      >
+        RTL
+      </button>
+
+      <!-- CTA -->
+      <a href="/pages/book-now.html"
+        class="hidden md:block bg-premium-500 hover:bg-premium-600 text-white px-6 py-2.5 rounded-full transition shadow-lg hover:shadow-premium-500/30"
+      >
+        Book Now
+      </a>
+
+
+
+      <!-- Mobile Menu -->
+      <button
+        id="menuBtn"
+        class="md:hidden text-2xl text-gray-800 dark:text-white"
+      >
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown -->
+  <div
+    id="mobileMenu"
+    class="hidden md:hidden px-6 pb-5 bg-white dark:bg-luxury-950 text-gray-700 dark:text-white border-t border-gray-200 dark:border-gray-800"
+  >
+    <a href="#" class="block py-3 hover:text-premium-500">Home</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Gallery</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Packages</a>
+    <a href="#" class="block py-3 hover:text-premium-500">Contact</a>
+
+    <a
+  href="/pages/book-now.html"
+  class="mt-4 block w-full text-center bg-premium-500 hover:bg-premium-600 text-white py-3 rounded-full transition"
+>
+  Book Now
+</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- PACKAGES HERO -->
+  <section class="relative py-12 md:py-22 bg-white dark:bg-gray-950 overflow-hidden transition-colors duration-300">
+
+    <div class="relative max-w-6xl mx-auto px-6 text-center">
+
+      <!-- Label -->
+      <p class="text-premium-500 uppercase tracking-[0.25em] font-semibold mb-5">
+        Elegant Packages for Every Occasion
+      </p>
+
+      <!-- Heading -->
+      <h1 class="text-4xl md:text-6xl font-bold leading-tight text-gray-900 dark:text-white">
+        Beautiful Balloon Packages,
+        <span class="text-premium-500">Designed for Your Celebration</span>
+      </h1>
+
+      <!-- Description -->
+      <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+        From intimate birthday setups to luxury wedding installations,
+        explore our thoughtfully crafted decor packages—
+        with flexible pricing and fully customizable options.
+      </p>
+
+      <!-- Quick stats -->
+      <div class="mt-12 flex flex-wrap justify-center gap-6">
+
+        <div class="bg-white dark:bg-gray-900 shadow-md px-7 py-4 rounded-2xl">
+          <h3 class="text-2xl font-bold text-premium-500">₹2,999+</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-300 mt-1">
+            Starting Price
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-gray-900 shadow-md px-7 py-4 rounded-2xl">
+          <h3 class="text-2xl font-bold text-premium-500">Custom</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-300 mt-1">
+            Tailored Designs
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-gray-900 shadow-md px-7 py-4 rounded-2xl">
+          <h3 class="text-2xl font-bold text-premium-500">24/7</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-300 mt-1">
+            Booking Support
+          </p>
+        </div>
+
+      </div>
+
+      <!-- CTA buttons -->
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <a href="#pricing"
+          class="bg-premium-500 hover:bg-premium-600 text-white px-8 py-3 rounded-full transition shadow-lg hover:shadow-premium-500/30">
+          Explore Packages
+        </a>
+
+        <a href="/pages/contact.html"
+          class="border border-premium-500 text-premium-500 px-8 py-3 rounded-full hover:bg-premium-50 dark:hover:bg-gray-900 transition">
+          Request Custom Quote
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PACKAGE SHOWCASE -->
+<section class="py-12 md:py-22  bg-ivory-100 dark:bg-gray-900 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <p class="text-premium-500 uppercase tracking-[0.25em] font-semibold mb-4">
+        Crafted for Every Celebration
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">
+        Explore Our
+        <span class="text-premium-500">Signature Packages</span>
+      </h2>
+
+      <p class="mt-4 max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
+        Thoughtfully designed setups tailored for birthdays, weddings,
+        baby showers, and unforgettable luxury moments.
+      </p>
+    </div>
+
+    <!-- Package Cards -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="group bg-white dark:bg-gray-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="overflow-hidden">
+          <img
+            src="/assets/images/gallery-1.jpg"
+            alt="Essential Package"
+            class="w-full h-72 object-cover group-hover:scale-105 transition duration-700"
+          >
+        </div>
+
+        <div class="p-6">
+          <p class="text-premium-500 font-semibold mb-2">Starting ₹2,999</p>
+          <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+            Essential Package
+          </h3>
+          <p class="mt-3 text-gray-600 dark:text-gray-300">
+            Balloon garland, backdrop styling, and personalized touches.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group bg-white dark:bg-gray-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="overflow-hidden">
+          <img
+            src="/assets/images/gallery-2.jpg"
+            alt="Premium Package"
+            class="w-full h-72 object-cover group-hover:scale-105 transition duration-700"
+          >
+        </div>
+
+        <div class="p-6">
+          <p class="text-premium-500 font-semibold mb-2">Starting ₹5,999</p>
+          <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+            Premium Package
+          </h3>
+          <p class="mt-3 text-gray-600 dark:text-gray-300">
+            Luxury balloon arches, custom themes, and elegant styling.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group bg-white dark:bg-gray-800 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
+        <div class="overflow-hidden">
+          <img
+            src="/assets/images/gallery-3.jpg"
+            alt="Luxury Package"
+            class="w-full h-72 object-cover group-hover:scale-105 transition duration-700"
+          >
+        </div>
+
+        <div class="p-6">
+          <p class="text-premium-500 font-semibold mb-2">Starting ₹9,999</p>
+          <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+            Luxury Signature
+          </h3>
+          <p class="mt-3 text-gray-600 dark:text-gray-300">
+            Full event transformation with premium bespoke decor.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRICING PACKAGES -->
+<section id="pricing" class="py-12 md:py-22 bg-white dark:bg-gray-950 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <p class="text-premium-500 uppercase tracking-[0.25em] font-semibold mb-4">
+        Transparent Pricing
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">
+        Choose Your
+        <span class="text-premium-500">Perfect Package</span>
+      </h2>
+
+      <p class="mt-4 max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
+        Flexible options designed to match your celebration style and budget.
+      </p>
+    </div>
+
+    <!-- Pricing Cards -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Essential -->
+      <div class="bg-ivory-100 cursor-pointer dark:bg-gray-900 rounded-3xl p-8 shadow-md">
+        <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+          Essential
+        </h3>
+
+        <p class="mt-4 text-4xl font-bold text-premium-500">
+          ₹2,999
+        </p>
+
+        <p class="mt-2 text-gray-600 dark:text-gray-300">
+          Perfect for intimate celebrations.
+        </p>
+
+        <ul class="mt-8 space-y-4 text-gray-700 dark:text-gray-200">
+          <li>✓ Balloon Garland</li>
+          <li>✓ Simple Backdrop</li>
+          <li>✓ Personalized Name Board</li>
+          <li>✓ Setup Included</li>
+        </ul>
+
+<button
+  class="mt-8 cursor-pointer w-full border border-premium-500 text-premium-500 py-3 rounded-full hover:bg-premium-50 transition"
+  onclick="window.location.href='book-now.html'"
+>
+  Select Package
+</button>
+      </div>
+
+      <!-- Premium (Featured) -->
+      <div class="relative cursor-pointer bg-premium-500 text-white rounded-3xl p-8 shadow-2xl scale-105">
+
+        <!-- Badge -->
+        <span class="absolute top-5 right-5 bg-white text-premium-500 text-xs font-semibold px-4 py-2 rounded-full">
+          Most Popular
+        </span>
+
+        <h3 class="text-2xl font-bold">
+          Premium
+        </h3>
+
+        <p class="mt-4 text-4xl font-bold">
+          ₹5,999
+        </p>
+
+        <p class="mt-2 text-white/80">
+          Luxury styling for standout events.
+        </p>
+
+        <ul class="mt-8 space-y-4">
+          <li>✓ Balloon Arch</li>
+          <li>✓ Premium Backdrop</li>
+          <li>✓ Theme Styling</li>
+          <li>✓ Personalized Setup</li>
+          <li>✓ Installation Included</li>
+        </ul>
+
+        <button class="mt-8 w-full cursor-pointer bg-white text-premium-500 py-3 rounded-full hover:bg-gray-100 transition"
+          onclick="window.location.href='book-now.html'">
+          Select Package
+        </button>
+      </div>
+
+      <!-- Luxury -->
+      <div class="bg-ivory-100 cursor-pointer dark:bg-gray-900 rounded-3xl p-8 shadow-md">
+        <h3 class="text-2xl font-bold text-gray-900 dark:text-white">
+          Luxury Signature
+        </h3>
+
+        <p class="mt-4 text-4xl font-bold text-premium-500">
+          ₹9,999
+        </p>
+
+        <p class="mt-2 text-gray-600 dark:text-gray-300">
+          Complete event transformation.
+        </p>
+
+        <ul class="mt-8 space-y-4 text-gray-700 dark:text-gray-200">
+          <li>✓ Bespoke Design</li>
+          <li>✓ Full Balloon Styling</li>
+          <li>✓ Floral Add-ons</li>
+          <li>✓ Luxury Backdrop</li>
+          <li>✓ Dedicated Setup Team</li>
+        </ul>
+
+        <button class="mt-8 w-full border cursor-pointer border-premium-500 text-premium-500 py-3 rounded-full hover:bg-premium-50 dark:hover:bg-gray-800 transition
+          onclick="window.location.href='book-now.html'"">
+          Select Package
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BESPOKE LUXURY SECTION -->
+<section class="py-24 bg-ivory-100 dark:bg-gray-900 transition-colors duration-300 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid md:grid-cols-2 gap-14 items-center">
+
+      <!-- Left Premium Image -->
+      <div class="relative group">
+        <img
+          src="/assets/images/baby-pink.jpg"
+          alt="Luxury Custom Balloon Decor"
+          class="rounded-[2rem] shadow-2xl w-full h-[550px] object-cover group-hover:scale-[1.02] transition duration-700"
+        />
+
+        <!-- Floating premium badge -->
+        <div class="absolute bottom-6 left-6 bg-white/90 dark:bg-gray-900/90 backdrop-blur-lg px-6 py-4 rounded-2xl shadow-xl">
+          <p class="text-sm text-gray-500 dark:text-gray-400">
+            Exclusively Designed For
+          </p>
+          <h4 class="text-2xl font-bold text-premium-500">
+            Your Special Moment
+          </h4>
+        </div>
+      </div>
+
+      <!-- Right Content -->
+      <div>
+
+        <!-- Small label -->
+        <p class="text-premium-500 uppercase tracking-[0.25em] font-semibold mb-5">
+          Bespoke Luxury Experience
+        </p>
+
+        <!-- Premium heading -->
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight text-gray-900 dark:text-white">
+          Your Vision,
+          <span class="text-premium-500">Beautifully Brought to Life</span>
+        </h2>
+
+        <!-- Emotional copy -->
+        <p class="mt-6 text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+          Every unforgettable celebration begins with a unique idea.
+          We transform your inspiration into a custom-designed
+          balloon experience—crafted with elegance, precision,
+          and luxury in every detail.
+        </p>
+
+        <p class="mt-4 text-gray-600 dark:text-gray-300 leading-relaxed">
+          From intimate gatherings to grand statement events,
+          our bespoke styling ensures your celebration feels
+          extraordinary from the very first glance.
+        </p>
+
+        <!-- Premium feature points -->
+        <div class="mt-8 space-y-4 text-gray-700 dark:text-gray-200">
+          <p>✨ Personalized themes tailored to your dream aesthetic</p>
+          <p>🎈 Premium installations crafted with luxury materials</p>
+          <p>💛 Thoughtful details that guests will never forget</p>
+          <p>📞 Complimentary consultation with expert styling advice</p>
+        </div>
+
+        <!-- CTA -->
+        <a href="/pages/book-now.html"
+          class="inline-block mt-8 bg-premium-500 hover:bg-premium-600 text-white px-8 py-3 rounded-full transition shadow-lg hover:shadow-premium-500/30">
+          Start Your Custom Design
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FINAL PREMIUM CTA -->
+<section class="py-12 md:py-22 bg-white dark:bg-gray-950 transition-colors duration-300 overflow-hidden">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <div class="relative text-center bg-premium-500 rounded-[2rem] px-8 md:px-16 py-20 shadow-2xl overflow-hidden">
+
+      <!-- Soft glow -->
+      <div class="absolute -top-20 -left-20 w-72 h-72 bg-white/10 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-20 -right-20 w-72 h-72 bg-white/10 rounded-full blur-3xl"></div>
+
+      <div class="relative z-10">
+
+        <!-- Small label -->
+        <p class="uppercase tracking-[0.25em] text-white/70 font-semibold mb-5">
+          Let’s Create Something Beautiful
+        </p>
+
+        <!-- Main heading -->
+        <h2 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+          Your Dream Celebration
+          <br>
+          Starts Here
+        </h2>
+
+        <!-- Description -->
+        <p class="mt-6 text-lg text-white/80 max-w-2xl mx-auto leading-relaxed">
+          Whether it’s a birthday, wedding, baby shower, or a special surprise,
+          we’re here to turn your ideas into unforgettable moments—
+          designed beautifully and styled to perfection.
+        </p>
+
+        <!-- Buttons -->
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+
+          <a href="/pages/contact.html"
+            class="bg-white text-premium-500 px-8 py-3 rounded-full font-medium hover:bg-gray-100 transition">
+            Book Your Celebration
+          </a>
+
+          <a href="/pages/gallery.html"
+            class="border border-white text-white px-8 py-3 rounded-full hover:bg-white/10 transition">
+            View More Designs
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<!-- PREMIUM FOOTER -->
+<footer class="bg-white dark:bg-luxury-950 border-t border-gray-200 dark:border-gray-800 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-20">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+      <!-- Brand -->
+      <div>
+        <h3 class="text-2xl font-bold text-premium-500 mb-4">
+          Balloon
+          <span class="text-gray-900 dark:text-white">
+            Studio
+          </span>
+        </h3>
+
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Creating elegant balloon installations and unforgettable
+          celebrations with premium styling and thoughtful details.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+<div>
+  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+    Quick Links
+  </h4>
+
+  <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+    <li><a href="/pages/index.html" class="hover:text-premium-500 transition">Home</a></li>
+    <li><a href="/pages/gallery.html" class="hover:text-premium-500 transition">Services</a></li>
+    <li><a href="/pages/packages.html" class="hover:text-premium-500 transition">Pricing</a></li>
+    <li><a href="/pages/gallery.html" class="hover:text-premium-500 transition">Gallery</a></li>
+    <li><a href="" class="hover:text-premium-500 transition">Contact</a></li>
+  </ul>
+</div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+          Our Services
+        </h4>
+
+        <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+          <li>Balloon Arches</li>
+          <li>Balloon Garlands</li>
+          <li>Centerpieces</li>
+          <li>Wedding Styling</li>
+          <li>Corporate Events</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-5">
+          Contact
+        </h4>
+
+        <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+          <li>📍 Your City, India</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉ hello@balloonstudio.com</li>
+        </ul>
+
+        <!-- Social -->
+        <div class="flex gap-4 mt-6">
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            f
+          </a>
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            ig
+          </a>
+
+          <a href="#"
+            class="w-10 h-10 rounded-full border border-gray-300 dark:border-gray-700 flex items-center justify-center hover:border-premium-500 hover:text-premium-500 transition">
+            in
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-16 pt-6 border-t border-gray-200 dark:border-gray-800 text-center text-gray-500 text-sm">
+      © 2026 Balloon Studio. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+<script src="/assets/js/main.js" ></script>
+</body>
+</html>
